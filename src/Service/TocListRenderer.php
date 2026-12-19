@@ -22,7 +22,7 @@ class TocListRenderer
             $link  = sprintf(
                 '<a href="#%s">%s</a>',
                 htmlspecialchars($heading['slug'], ENT_QUOTES, 'UTF-8'),
-                htmlspecialchars($heading['text'], ENT_QUOTES, 'UTF-8')
+                htmlspecialchars($heading['text'], ENT_QUOTES | ENT_HTML5, 'UTF-8', false)
             );
 
             if (empty($stack)) {
